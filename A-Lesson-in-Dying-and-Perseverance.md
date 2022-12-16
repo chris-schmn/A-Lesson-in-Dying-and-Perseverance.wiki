@@ -1,9 +1,9 @@
-<img src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" data-canonical-src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" width="500" height="350" />
-
 # Table of Contents
 1. [Introduction](#Introduction)
 2. [Death is the First Step](#Death-is-the-First-Step)
 3. [Despair is Not an Option](#Despair-is-Not-an-Option)
+
+<img src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" data-canonical-src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" width="500" height="350" />
 
 <img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="570" height="230" />
 
@@ -14,7 +14,7 @@ Below is a helpful overview of the struggle within FromSoftware games and how to
 
 # Death is the First Step
 
-Not every game is meant to give godlike powers that foes cannot best.  In order to get the most out of your experience, you must accept that death is an inevitability.  This is the first and most important step.
+Not every game is meant to give godlike powers that foes cannot best.  In order to get the most out of your experience, you must accept that death is an inevitability.  This is the first and most important step.  The sooner you come to terms with the fact that your character will die multiple times in the game, the better off you will be.  It's best to view each death as a learning experience.  Did you fall off a cliff?  Watch your step!  Did you forget to dodge or block at the right time?  Next time, plan your moves more carefully!  No challenge is too difficult to be overcome in these games.  Trial and error is the point.  Take a break if need be, the game isn't going anywhere.
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-UIz1UiLz3vve40oLyvGUDUnpFw6qKzCLw&usqp=CAU" data-canonical-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-UIz1UiLz3vve40oLyvGUDUnpFw6qKzCLw&usqp=CAU" width="600" height="350" />
 
@@ -22,6 +22,9 @@ Not every game is meant to give godlike powers that foes cannot best.  In order 
 
 There is a solid chance that if you have never experienced this type of game that you will be overcome with despair, likely early on in your experience with a particular game in the FromSoft library.  Do not give in to this despair.  Below are examples of statements of despair and the counterargument against those statements to help push you through the insurmountable doubt of the moment.
 
+
 |Statement of Despair | Argument Against|
 ---|---
-|"I have restarted this game several times after not being able to kill the introductory boss" | Most of the time, the first major roadblock in a From game is not meant to be passed. It is meant to provide the first and most important lesson of these games: Death is inevitable.
+|"I have restarted this game several times after not being able to kill the introductory boss" | Most of the time, the first major roadblock in a From game is not meant to be passed. It is meant to provide the first and most important lesson of these games: Death is inevitable.|
+|"I'm making no progress in this game and keep ending up back at the same spot after I die."| There is a common misconception about these games that you lose progress when you die, which is true to an extent but does not cover the whole truth.  The reality is you retain the items you gain and any shortcuts you unlock before death are saved within the game.|
+
