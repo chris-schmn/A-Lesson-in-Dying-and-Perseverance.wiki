@@ -2,6 +2,7 @@
 1. [Introduction](#Introduction)
 2. [Death is the First Step](#Death-is-the-First-Step)
 3. [Despair is Not an Option](#Despair-is-Not-an-Option)
+4. [Statements of Despair and Arguments of Hope](#statements-of-despair-and-arguments-of-hope)
 
 <img src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" data-canonical-src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" width="500" height="350" />
 
@@ -22,8 +23,8 @@ Not every game is meant to give godlike powers that foes cannot best.  In order 
 
 There is a solid chance that if you have never experienced this type of game that you will be overcome with despair, likely early on in your experience with a particular game in the FromSoft library.  Do not give in to this despair.  Below are examples of statements of despair and the counterargument against those statements to help push you through the insurmountable doubt of the moment.
 
-
-|Statement of Despair | Argument Against|
+## Statements of Despair and Arguments of Hope
+|Statements of Despair | Arguments of Hope|
 ---|---
 |"I have restarted this game several times after not being able to kill the introductory boss" | Most of the time, the first major roadblock in a From game is not meant to be passed. It is meant to provide the first and most important lesson of these games: Death is inevitable.  Also, the first death in these games is often tied to the first trophy/achievement you'll receive in the game and it usually unlocks a location, vendors, and new avenues to explore.  Remember that acceptance of death is key.|
 |"I'm making no progress in this game and keep ending up back at the same spot after I die."| There is a common misconception about these games that you lose progress when you die, which is true to an extent in terms of losing coins and experience points (which might have a different name depending on which From game you're playing) but does not cover the whole truth.  The reality is that you retain the items you gain and any shortcuts you unlock before death are saved within the game.  This means that you can often times run through an area, picking up items and unlocking shortcuts that make the return trip much easier.|
