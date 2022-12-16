@@ -1,5 +1,10 @@
 <img src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" data-canonical-src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" width="500" height="350" />
 
+# Table of Contents
+1. [Introduction](#Introduction)
+2. [Death is the First Step](#Death-is-the-First-Step)
+3. [Despair is Not an Option](#Despair-is-Not-an-Option)
+
 <img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="570" height="230" />
 
 # Introduction
