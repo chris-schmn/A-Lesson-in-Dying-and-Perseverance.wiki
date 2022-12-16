@@ -1,6 +1,6 @@
 <img src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" data-canonical-src="https://twistedvoxel.com/wp-content/uploads/2022/07/fromsoftware-logo.jpg" width="500" height="350" />
 
-<img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="470" height="200" />
+<img src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" data-canonical-src="https://pbs.twimg.com/media/FMpjm7sWUAAfzCl.jpg:large" width="570" height="230" />
 
 # Introduction
 
